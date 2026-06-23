@@ -1,0 +1,86 @@
+export const ARCHIVE_COLUMNS = [
+  {
+    id: '01',
+    labelZh: '学院介绍',
+    labelEn: 'About',
+    bgImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop',
+    title: 'About.',
+    description: '华东师范大学设计学院致力于跨学科创新。我们在复杂的社会语境中重塑设计的边界。',
+    buttons: [
+      { label: '学院概况', type: 'outline', action: 'about' },
+      { label: '专业介绍', type: 'outline', action: 'majors' },
+    ],
+  },
+  {
+    id: '02',
+    labelZh: '教学科研',
+    labelEn: 'Education',
+    bgImage: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1200&auto=format&fit=crop',
+    title: 'Education.',
+    description: '通过前沿课题与实践项目，探索设计学的未来可能与社会价值。',
+    buttons: [
+      { label: '教学团队', type: 'outline', action: 'about' },
+      { label: '教学课程', type: 'outline', action: 'majors' },
+      { label: '教学改革', type: 'outline', action: 'teaching' },
+      { label: '科研成果', type: 'outline', action: 'research' },
+    ],
+  },
+  {
+    id: '03',
+    labelZh: '智能设计',
+    labelEn: 'Intelligence',
+    bgImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop',
+    title: 'Intelligence.',
+    description: '关注社会变迁，发挥学科优势，以设计力量服务公众、企业与地方发展。',
+    buttons: [
+      { label: '具身智能设计', type: 'outline', action: 'service' },
+      { label: '智能交互设计', type: 'outline', action: 'service' },
+      { label: '智能穿戴设计', type: 'outline', action: 'service' },
+      { label: '智能空间设计', type: 'outline', action: 'service' },
+    ],
+  },
+  {
+    id: '04',
+    labelZh: '国际交流',
+    labelEn: 'Global',
+    bgImage: 'https://images.unsplash.com/photo-1541888002-39c4384cb322?q=80&w=1200&auto=format&fit=crop',
+    title: 'Global.',
+    description: '通过国际交流与合作不断拓宽办学视野。',
+    buttons: [
+      { label: '查看更多', type: 'outline', action: 'global' },
+    ],
+  },
+  {
+    id: '05',
+    labelZh: '学生作品',
+    labelEn: 'Works',
+    bgImage: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1200&auto=format&fit=crop',
+    title: 'Works.',
+    description: '展示学生在各专业方向的探索与实践成果。汇集来自不同维度的创新设计思考与表达。',
+    buttons: [
+      { label: '作品一览', type: 'outline', action: 'gallery' },
+    ],
+  },
+  {
+    id: '06',
+    labelZh: '学院动态',
+    labelEn: 'News',
+    bgImage: 'https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&w=1200&auto=format&fit=crop',
+    title: 'News.',
+    description: '关注学院最新资讯。',
+    buttons: [
+      { label: '查看更多', type: 'outline', action: 'news' },
+    ],
+  },
+  {
+    id: '07',
+    labelZh: '知识图谱',
+    labelEn: 'Graph',
+    bgImage: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200&auto=format&fit=crop',
+    title: 'Graph.',
+    description: '设计知识的相互关联。',
+    buttons: [
+      { label: '开始探索', type: 'outline', action: 'graph' },
+    ],
+  },
+];
